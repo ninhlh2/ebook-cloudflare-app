@@ -1,0 +1,8 @@
+{
+  "name": "EPUB Library",
+  "short_name": "EPUB",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#202124"
+}

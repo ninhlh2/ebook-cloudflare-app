@@ -1,0 +1,16 @@
+name = "ebook-api"
+main = "apps/api/src/index.ts"
+compatibility_date = "2025-12-10"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ebook-db"
+database_id = "912f8714-614b-4f86-b791-727389183774"
+
+[[r2_buckets]]
+binding = "BOOKS"
+bucket_name = "ebook-files"
+
+[vars]
+APP_ORIGIN = "https://ebook-app-7mz.pages.dev"
+COOKIE_NAME = "ebook_session"
